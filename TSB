@@ -1,0 +1,103 @@
+local Rayfield = loadstring(game:HttpGet('https://sirius.menu/rayfield'))()
+
+local Window = Rayfield:CreateWindow({
+   Name = "PauseGpam",
+   Icon = 0,
+   LoadingTitle = "PauseGpam Loading...",
+   LoadingSubtitle = "powered by Rayfield",
+   ShowText = "Tap to open menu",
+   Theme = "Blackout", -- Чёрная тема
+   ToggleUIKeybind = "K",
+   DisableRayfieldPrompts = false,
+   DisableBuildWarnings = false,
+   ConfigurationSaving = {
+      Enabled = true,
+      FolderName = "PauseGpamConfig",
+      FileName = "PauseGpamSave"
+   },
+   Discord = {
+      Enabled = false,
+      Invite = "noinvitelink",
+      RememberJoins = true
+   },
+   KeySystem = true, -- ВКЛЮЧИТЬ КЛЮЧ СИСТЕМУ
+   KeySettings = {
+      Title = "PauseGpam Key",
+      Subtitle = "Введите ключ для доступа",
+      Note = "Ключ: Hello",
+      FileName = "PauseGpamKey",
+      SaveKey = true,
+      GrabKeyFromSite = false,
+      Key = {"Hello"}
+   }
+})
+
+-- Создание вкладок (Tabs)
+local MiscTab = Window:CreateTab("Misc", 4483362458)
+local LocalTab = Window:CreateTab("Local", 4483362458)
+local EspTab = Window:CreateTab("Esp", 4483362458)
+local DummyTab = Window:CreateTab("Dummy", 4483362458)
+local TechTab = Window:CreateTab("Tech", 4483362458)
+local AutoTab = Window:CreateTab("Auto", 4483362458)
+local ServerTab = Window:CreateTab("Server", 4483362458)
+local AutoBlockTab = Window:CreateTab("Auto Block", 4483362458)
+local AdminTab = Window:CreateTab("Admin", 4483362458)
+
+-- Пример кнопок (можно вставить свои или оставить эти)
+MiscTab:CreateButton({
+   Name = "M1 Reach",
+   Callback = function()
+      loadstring(game:HttpGet("https://raw.githubusercontent.com/Kietba/Kietba/refs/heads/main/M1%20Reach%20Rework"))()
+   end,
+})
+
+MiscTab:CreateButton({
+   Name = "Aimbot",
+   Callback = function()
+      loadstring(game:HttpGet("https://raw.githubusercontent.com/Kietba/Kietba/refs/heads/main/Aimlock%20By%20YQANTG"))()
+   end,
+})
+
+MiscTab:CreateButton({
+   Name = "FaceLock",
+   Callback = function()
+      loadstring(game:HttpGet("https://raw.githubusercontent.com/Kietba/Kietba/refs/Tsb/FACELOCK"))()
+   end,
+})
+
+MiscTab:CreateButton({
+   Name = "Block Aimlock",
+   Callback = function()
+      loadstring(game:HttpGet("https://raw.githubusercontent.com/Kietba/Kietba/refs/heads/main/Block%20Aimlock"))()
+   end,
+})
+
+MiscTab:CreateButton({
+   Name = "Orbit",
+   Callback = function()
+      loadstring(game:HttpGet("https://raw.githubusercontent.com/Kietba/Kietba/refs/heads/main/Orbit%20by%20YQANTG"))()
+   end,
+})
+
+MiscTab:CreateButton({
+   Name = "Fake Dash ( Q )",
+   Callback = function()
+      loadstring(game:HttpGet("https://raw.githubusercontent.com/Kietba/Kietba/refs/heads/main/Fake%20Dash%20Q"))()
+   end,
+})
+
+MiscTab:CreateButton({
+   Name = "No Slide Dash EndLag",
+   Callback = function()
+      loadstring(game:HttpGet("https://raw.githubusercontent.com/Slaphello/No-endlag-side-dash/refs/heads/main/No%20endlag%20side%20dash"))()
+   end,
+})
+
+MiscTab:CreateButton({
+   Name = "Keyboard",
+   Callback = function()
+      loadstring(game:HttpGet("https://raw.githubusercontent.com/AZYsGithub/Delta-Scripts/refs/heads/main/MobileKeyboard.txt"))()
+   end,
+})
+
+-- Добавляй дальше кнопки и функции для других вкладок по аналогии!
